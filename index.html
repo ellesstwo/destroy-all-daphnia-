@@ -10,7 +10,24 @@
         <h1>Destroy All Daphnia!</h1>
 
         <div id ="game">
-            <div id ="map"></div>
+            <!-- board stacks two layers on top of each other:
+                 map = the clickable tiles (rebuilt every renderMap)
+                 units = the sprites (created once, only moved around) -->
+            <div id="board">
+                <div id="map"></div>
+                <div id="units"></div>
+
+                <div id="dialogue" class="hidden">
+                    <div id="portraitLeft" class="portrait"></div>
+                    <div id="portraitRight" class="portrait"></div>
+
+                    <div id="dialogueBox">
+                        <p id="speaker"></p>
+                        <p id="line"></p>
+                        <p id="next">click to continue ▼</p>
+                    </div>
+                </div>
+            </div>
             <div id="sidebar">
                 <p id="phase">Scientist Phase</p>
                 <p id="turn">Turn 1</p>
@@ -27,6 +44,33 @@
                 <hr>
                 <div id="daphniaStats"></div>
             </div>
+        </div>
+
+        <!-- battle screen, hidden until an attack happens -->
+        <div id="battle" class="hidden">
+            <div id="battleStage">
+                <!-- left side = daphnia, right side = scientist (like fire emblem) -->
+                <div class="fighter" id="fighterLeft">
+                    <div class="battleSprite"></div>
+                </div>
+                <div class="fighter" id="fighterRight">
+                    <div class="battleSprite facingLeft"></div>
+                </div>
+                <p id="damageNumber"></p>
+            </div>
+            <div id="battleInfo">
+                <div class="battleCard" id="cardLeft">
+                    <p class="battleName"></p>
+                    <div class="hpBar"><div class="hpFill"></div></div>
+                    <p class="hpText"></p>
+                </div>
+                <div class="battleCard" id="cardRight">
+                    <p class="battleName"></p>
+                    <div class="hpBar"><div class="hpFill"></div></div>
+                    <p class="hpText"></p>
+                </div>
+            </div>
+        </div>
         </div>
     </body>
 
