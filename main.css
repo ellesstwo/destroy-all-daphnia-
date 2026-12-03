@@ -7,11 +7,14 @@ body {
 #game {
     display: flex;
     gap: 20px;
+    align-items: flex-start;
 }
 
 #map {
     display: grid;
     grid-template-columns: repeat(10, 48px);
+    grid-template-rows: repeat(10, 48px);
+    gap: 0;
 }
 
 .tile {
@@ -41,4 +44,14 @@ body {
 .attackRange {
     box-shadow: inset 0 0 0 3px red;
     cursor: crosshair;
+}
+
+.acted {
+    background-color: gray;
+    cursor: default;
+}
+
+.selected {
+    background-color: #658fff;
+    border: 2px solid white;
 }
