@@ -1,0 +1,44 @@
+body {
+    background-color: darkblue;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#game {
+    display: flex;
+    gap: 20px;
+}
+
+#map {
+    display: grid;
+    grid-template-columns: repeat(10, 48px);
+}
+
+.tile {
+    width: 48px;
+    height: 48px;
+    background-color: #548e9e;
+    border: 1px solid #396475;
+    box-sizing: border-box;
+}
+
+.reachable {
+    background-color: lightskyblue;
+    cursor: pointer;
+}
+
+.scientist {
+    background-color: royalblue;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.daphnia {
+    background-color: crimson;
+    border: 2px solid white;
+}
+
+.attackRange {
+    box-shadow: inset 0 0 0 3px red;
+    cursor: crosshair;
+}
